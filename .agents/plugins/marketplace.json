@@ -1,7 +1,7 @@
 {
   "name": "healme-reports",
   "interface": {
-    "displayName": "Growth HealMe"
+    "displayName": "Growth HM"
   },
   "plugins": [
     {
